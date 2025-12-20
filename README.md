@@ -1,2 +1,5 @@
-# Simon-Game
-Interactive memory challenge game where players must repeat random sequences of lights and sounds.
+# Simon Game
+
+An interactive memory challenge where players repeat randomly generated sequences of lights and sounds.
+
+🔗 Live demo: https://enterayush.github.io/Simon-Game/
